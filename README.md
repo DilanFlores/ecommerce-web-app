@@ -2,6 +2,8 @@
 
 Full Stack e-commerce platform developed with React and .NET, focused on providing a modern online shopping experience with secure authentication, order management, and payment validation.
 
+> **Note:** This project was developed as a team for a course at the University of Costa Rica (UCR). The original development, including the full commit history, took place on the university's institutional GitLab (GitUCR), as requested by the professor. This repository contains the final version of the project.
+
 ---
 
 # 📌 Description
@@ -21,6 +23,16 @@ The platform includes features such as:
 
 ---
 
+# 👤 My Role
+
+- Served as **Scrum Master** during the first sprint, leading planning and daily follow-up
+- Participated in **requirements gathering** with the team
+- Developed **backend and frontend** features in later sprints
+- Designed the **SQL Server database**, including stored procedures and triggers
+- Executed **automated tests** with Playwright
+
+---
+
 # ⚙️ Technologies Used
 
 ## Frontend
@@ -28,16 +40,17 @@ The platform includes features such as:
 - React.js
 - JavaScript
 - CSS
+- Bootstrap
 
 ## Backend
 
 - .NET
-- REST API
+- REST API (MVC pattern)
 - JWT Authentication
 
 ## Database
 
-- SQL Server
+- SQL Server (stored procedures and triggers)
 - Azure SQL Database
 
 ## Testing & QA
@@ -74,6 +87,28 @@ The platform includes features such as:
 4. Customers complete payments through SINPE Móvil  
 5. Administrators manually verify payments  
 6. Data is stored and managed in SQL Server hosted on Azure  
+
+---
+
+# 🚀 How to Run
+
+### Backend (.NET)
+
+```bash
+cd [backend-folder]
+dotnet restore
+dotnet run
+```
+
+Configure the SQL Server connection string in `appsettings.json` (do not commit real credentials).
+
+### Frontend (React)
+
+```bash
+cd [frontend-folder]
+npm install
+npm start
+```
 
 ---
 
